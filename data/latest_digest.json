@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-04",
+  "papers": [
+    {
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "url": "https://huggingface.co/papers/2611.41659",
+      "arxiv_url": "https://arxiv.org/abs/2611.41659",
+      "summary": "",
+      "upvotes": 266,
+      "authors": [
+        "Chenhao Dang",
+        "Jiahe Song",
+        "Tonghan Wang"
+      ]
+    },
+    {
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "url": "https://huggingface.co/papers/2612.00725",
+      "arxiv_url": "https://arxiv.org/abs/2612.00725",
+      "summary": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context.",
+      "upvotes": 233,
+      "authors": [
+        "Ran Chen",
+        "Haodong Wang",
+        "Haojian Huang"
+      ]
+    },
+    {
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "url": "https://huggingface.co/papers/2612.03907",
+      "arxiv_url": "https://arxiv.org/abs/2612.03907",
+      "summary": "",
+      "upvotes": 114,
+      "authors": [
+        "Wenjun Feng",
+        "Yifei Shen",
+        "Hao Liu"
+      ]
+    },
+    {
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "url": "https://huggingface.co/papers/2612.05086",
+      "arxiv_url": "https://arxiv.org/abs/2612.05086",
+      "summary": "",
+      "upvotes": 87,
+      "authors": [
+        "Geon Yeong Park",
+        "Gayoung Lee",
+        "Jungho Lee"
+      ]
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322",
+      "arxiv_url": "https://arxiv.org/abs/2612.06322",
+      "summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
+      "upvotes": 69,
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki"
+      ]
+    }
+  ]
+}
