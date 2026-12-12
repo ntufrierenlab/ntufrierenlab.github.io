@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "papers": [
+    {
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "arxiv_url": "https://arxiv.org/abs/2612.17181",
+      "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
+      "upvotes": 126,
+      "authors": [
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao"
+      ]
+    },
+    {
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "url": "https://huggingface.co/papers/2612.14777",
+      "arxiv_url": "https://arxiv.org/abs/2612.14777",
+      "summary": "",
+      "upvotes": 89,
+      "authors": [
+        "Liujia Ma",
+        "Yiming Hao",
+        "Jiewen Xiao"
+      ]
+    },
+    {
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "url": "https://huggingface.co/papers/2612.17246",
+      "arxiv_url": "https://arxiv.org/abs/2612.17246",
+      "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
+      "upvotes": 87,
+      "authors": [
+        "Fei Shen",
+        "Linrui Xu",
+        "Chuancheng Shi"
+      ]
+    },
+    {
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "arxiv_url": "https://arxiv.org/abs/2612.17172",
+      "summary": "",
+      "upvotes": 51,
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang"
+      ]
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "arxiv_url": "https://arxiv.org/abs/2612.15631",
+      "summary": "",
+      "upvotes": 50,
+      "authors": [
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Shengming Yin"
+      ]
+    }
+  ]
+}
