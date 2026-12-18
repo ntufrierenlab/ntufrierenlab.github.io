@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-18",
+  "papers": [
+    {
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "arxiv_url": "https://arxiv.org/abs/2612.23279",
+      "summary": "",
+      "upvotes": 336,
+      "authors": [
+        "Kirill Borodin",
+        "Maxim Maslov",
+        "Vasilii Kudryavtsev"
+      ]
+    },
+    {
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "arxiv_url": "https://arxiv.org/abs/2612.28817",
+      "summary": "",
+      "upvotes": 69,
+      "authors": [
+        "Haoyuan Chen",
+        "Shuo Liang",
+        "Hexin Wang"
+      ]
+    },
+    {
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "arxiv_url": "https://arxiv.org/abs/2612.29160",
+      "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+      "upvotes": 61,
+      "authors": [
+        "Zhixuan Liu",
+        "Ziyue Xu",
+        "Yixing Zhang"
+      ]
+    },
+    {
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "arxiv_url": "https://arxiv.org/abs/2612.29238",
+      "summary": "",
+      "upvotes": 56,
+      "authors": [
+        "Juanxi Tian",
+        "Jiadong Hou",
+        "Xin Lin"
+      ]
+    },
+    {
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "arxiv_url": "https://arxiv.org/abs/2612.29132",
+      "summary": "",
+      "upvotes": 47,
+      "authors": [
+        "Yilong Xu",
+        "Zilin Wang",
+        "Hangyu Ran"
+      ]
+    }
+  ]
+}
