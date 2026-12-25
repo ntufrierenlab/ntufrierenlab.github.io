@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-25",
+  "papers": [
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "arxiv_url": "https://arxiv.org/abs/2612.41450",
+      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+      "upvotes": 100,
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu"
+      ]
+    },
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "arxiv_url": "https://arxiv.org/abs/2612.41291",
+      "summary": "",
+      "upvotes": 96,
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang"
+      ]
+    },
+    {
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "arxiv_url": "https://arxiv.org/abs/2612.31967",
+      "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
+      "upvotes": 77,
+      "authors": [
+        "Cheng Yang",
+        "Youjin Wang",
+        "Kun Liu"
+      ]
+    },
+    {
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "arxiv_url": "https://arxiv.org/abs/2612.32186",
+      "summary": "",
+      "upvotes": 72,
+      "authors": [
+        "Mingfei Lu",
+        "Xixuan Hao",
+        "Zinuo Li"
+      ]
+    },
+    {
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "arxiv_url": "https://arxiv.org/abs/2612.39353",
+      "summary": "",
+      "upvotes": 47,
+      "authors": [
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Jingyi Yang"
+      ]
+    }
+  ]
+}
