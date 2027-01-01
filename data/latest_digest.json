@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-01",
+  "papers": [
+    {
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "arxiv_url": "https://arxiv.org/abs/2612.51192",
+      "summary": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.",
+      "upvotes": 26,
+      "authors": [
+        "Junyu Zhang",
+        "Mingtong Zhang",
+        "Runpei Dong"
+      ]
+    },
+    {
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "arxiv_url": "https://arxiv.org/abs/2612.44359",
+      "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
+      "upvotes": 19,
+      "authors": [
+        "Xuanwang Zhang",
+        "Yuteng Han",
+        "Xinyu Liu"
+      ]
+    },
+    {
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "arxiv_url": "https://arxiv.org/abs/2612.47935",
+      "summary": "",
+      "upvotes": 12,
+      "authors": [
+        "Weifeng Lin",
+        "Xuecheng Wu",
+        "Ruiqi Yan"
+      ]
+    },
+    {
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "arxiv_url": "https://arxiv.org/abs/2612.49296",
+      "summary": "A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster inference.",
+      "upvotes": 8,
+      "authors": [
+        "Zanwei Zhou",
+        "Yizhen Zhang",
+        "Xijun Wang"
+      ]
+    },
+    {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "arxiv_url": "https://arxiv.org/abs/2612.48314",
+      "summary": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time.",
+      "upvotes": 6,
+      "authors": [
+        "Yanlin Li",
+        "Hongzhan Lin",
+        "Meng Luo"
+      ]
+    }
+  ]
+}
